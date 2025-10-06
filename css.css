@@ -1,0 +1,242 @@
+/* --- RESET --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- FUENTES PERSONALIZADAS --- */
+@font-face {
+  font-family: 'cool';
+  src: url("schol.ttf");
+}
+@font-face {
+  font-family: 'perros';
+  src: url("perro.otf");
+}
+
+/* --- GLOBAL --- */
+body {
+  font-family: 'cool', sans-serif;
+  line-height: 1.6;
+  color: #351F14;
+  background: #fff;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+h1, h2, h3 {
+  font-family: 'cool';
+  margin-bottom: 10px;
+}
+p {
+  font-family: 'perros';
+  font-size: 18px;
+}
+
+/* --- BOTONES --- */
+.btn, .conoce, .cap1 {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  border-radius: 1rem;
+  color: #fff;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+.btn:hover, .conoce:hover, .cap1:hover {
+  transform: scale(1.05);
+}
+.btn {
+  background: #351F14;
+}
+.conoce {
+  background: #ba5c12;
+}
+.cap1 {
+  background: #E5152E;
+  margin-top: 1rem;
+}
+
+/* --- HEADER --- */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #FFC233;
+}
+.señora {
+  width: 300px;
+  height: auto;
+}
+.main-nav a {
+  margin-left: 20px;
+  font-weight: bold;
+  color: #351F14;
+}
+
+/* --- BIENVENIDA --- */
+.welcome {
+  min-height: 100vh;
+  background: url("otoño.png") center/cover no-repeat;
+  padding: 60px 20px;
+  text-align: center;
+}
+.welcome h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+.welcome p {
+  max-width: 900px;
+  margin: 0 auto 30px auto;
+  font-size: 20px;
+}
+
+/* --- HERO --- */
+.hero .stage {
+  min-height: 100vh;
+  background: url("escenario.png") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 80px;
+  color: #fff;
+  text-align: left;
+}
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+.hero p {
+  max-width: 500px;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* --- HISTORIA --- */
+.story {
+  padding: 60px 20px;
+  text-align: center;
+}
+.cuadro {
+  max-width: 700px;
+  margin: 20px auto;
+  background: rgba(255,255,255,0.9);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* --- CAPÍTULOS --- */
+.titulo {
+  text-align: center;
+  margin: 40px 0 20px;
+}
+.chapters {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+.chapter img {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+}
+.flechas {
+  width: 50px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.flechas:hover {
+  transform: scale(1.2);
+}
+
+/* --- PERSONAJES --- */
+.characters {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+  background: url("sep.png") center/cover no-repeat;
+}
+.foondo2 {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  background: url("Gemini_Generated_Image_6uuj816uuj816uuj.png") center/cover no-repeat;
+  padding: 20px;
+  border-radius: 10px;
+}
+.char {
+  text-align: center;
+}
+.personajet {
+  width: 180px;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+/* --- CREADORES --- */
+.fondo {
+  width: 100%;
+  background: url("oficinas.png") center/cover no-repeat;
+  padding: 60px 20px;
+}
+.unico {
+  text-align: center;
+  margin-bottom: 30px;
+  color: black;
+}
+.movedor {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.creador {
+  text-align: center;
+  color: white;
+}
+.tallaL {
+  width: 250px;
+  height: auto;
+}
+
+/* --- FOOTER --- */
+footer {
+  background: #ebebeb;
+  color: #000000;
+  padding: 40px 20px;
+}
+footer .cols {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+}
+footer h3 {
+  margin-bottom: 10px;
+}
+footer a {
+  color: #fff;
+}
+.identdv {
+  width: 100px;
+  margin-top: 10px;
+}
+.negro{
+  color: black;
+}
+.cambios{
+  color: black;
+}
+.titulo{
+  color: black;
+}
