@@ -175,6 +175,7 @@ p {
 }
 .char {
   text-align: center;
+  color: black;
 }
 .personajet {
   width: 180px;
